@@ -20,7 +20,7 @@
     "@typescript-eslint/eslint-plugin": "8.74.0",
     "@typescript-eslint/parser": "8.74.0",
     "eslint": "9.39.5",
-    "eslint-config-prettier": "10.1.8",
+    "eslint-config-prettier": "10.1.9",
     "prettier": "3.10.1",
     "typescript": "6.0.3",
     "wrangler": "4.107.1"
