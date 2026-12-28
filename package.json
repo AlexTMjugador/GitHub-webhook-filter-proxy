@@ -23,7 +23,7 @@
     "eslint-config-prettier": "10.2.0",
     "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "wrangler": "4.107.1"
+    "wrangler": "4.177.0"
   },
   "dependencies": {
     "hex-to-array-buffer": "2.0.0",
